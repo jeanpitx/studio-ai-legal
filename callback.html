@@ -1,0 +1,8 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>studio-ai - autorización</title><link rel="stylesheet" href="style.css"></head><body>
+<h1>Autorización recibida</h1>
+<p>Volviendo a la herramienta local... Si no pasa nada, abre el panel en tu computador (<code>127.0.0.1:8765</code>) y vuelve a intentarlo.</p>
+<script>
+// Pasa la respuesta de TikTok (code, state o error) al panel local del propietario.
+location.replace("http://127.0.0.1:8765/tiktok/callback" + location.search);
+</script>
+</body></html>
